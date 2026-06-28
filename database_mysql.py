@@ -11,7 +11,7 @@ def get_connection():
     return mysql.connector.connect(
         host="127.0.0.1",
         user="root",
-        password="",
+        password="2235",
         database="arcane_db",
         auth_plugin="mysql_native_password"
     )
